@@ -2,3 +2,7 @@
 
 Welcome to the wiki pages of 2PAnalyzer!
 Currently this wiki only serves as a idea design board to guide development.
+
+[[Program Stucture|program_structure]]
+[[Plugin architecture|plugin_archi]]
+
