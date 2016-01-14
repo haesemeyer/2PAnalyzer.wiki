@@ -15,11 +15,11 @@ To allow passing of image data between the plugins and the application the plugi
 ```C#
 public interface IPlugin
 {
-  public string Name{get;}
+  string Name{get;}
 
-  public string SubCategory{get;}
+  string SubCategory{get;}
 
-  public Type PluginType{get;}
+  Type PluginType{get;}
 }
 ```
 
