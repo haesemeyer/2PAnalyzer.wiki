@@ -8,7 +8,11 @@ Plugins should be identifiable within the application and provide both adequate 
 To allow passing of image data between the plugins and the application the plugin API will also contain the definition of an ImageStack class which will be used to represent the 4D stacks throughout the program.
 
 ## Plugin interfaces
-TODO
+
+#IPlugin
+"General information" interface. Should allow to query for information such as Plugin-Name, Subcategory (for menu grouping) as well as plugin-type (such as Stack-loading, filtering, etc.). The plugin type will determine both the top-level menu that the plugin will be inserted under, as well as what other interface the type would need to implement (is this redundancy necessary? Alternatively we could use reflection to just look for the second interface?).
+
+
 
 ## ImageStack class
 
