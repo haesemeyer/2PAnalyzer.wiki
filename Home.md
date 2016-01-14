@@ -5,5 +5,5 @@ Currently this wiki only serves as a idea design board to guide development.
 
 [[Program Stucture|Program Structure]]
 
-[[Plugin architecture|Plugin Architecture]]
+[[Plugin Architecture|Plugin Architecture]]
 
