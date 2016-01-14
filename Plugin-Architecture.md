@@ -12,8 +12,6 @@ To allow passing of image data between the plugins and the application the plugi
 ###IPlugin
 "General information" interface. Should allow to query for information such as Plugin-Name, Subcategory (for menu grouping) as well as plugin-type (such as Stack-loading, filtering, etc.). The plugin type will determine both the top-level menu that the plugin will be inserted under, as well as what other interface the type would need to implement (is this redundancy necessary? Alternatively we could use reflection to just look for the second interface?).
 
-
-
 ## ImageStack class
 
 Class to represent time-series of 3D stacks. Should have flexibility to accommodate both xyz-t as well as xyt-z ordered data.
