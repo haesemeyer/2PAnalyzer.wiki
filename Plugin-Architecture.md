@@ -5,6 +5,8 @@ Plugins are accessed via a set of standardized interfaces that are defined in a 
 
 Plugins should be identifiable within the application and provide both adequate information to the main program to embed them in the menu structure as well as functions that accomplish the purpose of the plugin itself. Since the functional interfaces required by different types of plugins (file-loading versus filtering for example) are likely different, the idea would be for each plugin class to implement two separate interfaces. One interface that every plugin class implements regardless of type and one that is type-specific.
 
+To allow passing of image data between the plugins and the application the plugin API will also contain the definition of an ImageStack class which will be used to represent the 4D stacks throughout the program.
+
 ## Plugin interfaces
 TODO
 
