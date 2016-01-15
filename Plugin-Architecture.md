@@ -23,4 +23,4 @@ public interface IPlugin
 }
 ```
 
-*What about additional parameters that plugins might need, such as filter region sizes, thresholds, etc.?*
+*What about additional parameters that plugins might need, such as filter region sizes, thresholds, etc.? User dialog on function call, i.e. fully managed by plugin? Separate method in IPlugin that allows displaying configuration dialog? Method/Property in IPlugin that allows integration into an options dialog of the program itself?*
