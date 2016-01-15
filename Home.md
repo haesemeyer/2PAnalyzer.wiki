@@ -7,3 +7,5 @@ Currently this wiki only serves as a idea design board to guide development.
 
 [[Plugin Architecture|Plugin Architecture]]
 
+[[Image stack class|ImageStack]]
+
