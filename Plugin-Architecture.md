@@ -22,3 +22,5 @@ public interface IPlugin
   Type PluginType{get;}
 }
 ```
+
+What about additional parameters that plugins might need, such as filter region sizes, thresholds, etc.?
