@@ -19,6 +19,10 @@ public abstract class ImageStack : IDisposable
 
 public class ImageStack8 : ImageStack
 {
+  public byte* ImageData
+  {
+    get{ return (byte*)_imageData;}
+  }
   //...
 }
 
